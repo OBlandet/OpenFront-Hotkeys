@@ -1,3 +1,6 @@
+# ADDED MENU TO SELECT WHAT IS PLACABLE IN-GAME AND FACTORY
+
+
 # 🌍 AutoHotkey Script for openfront.io
 
 This AutoHotkey script helps you play [openfront.io](https://openfront.io) more efficiently by assigning keyboard shortcuts to common game actions.
@@ -61,6 +64,8 @@ This AutoHotkey script helps you play [openfront.io](https://openfront.io) more 
 | 💣 Launch atom bomb     | `t` |
 | ☢️ Launch hydrogen bomb | `y` |
 | 💀 Launch MIRV          | `u` |
+| 🏭 Build factory        | `l` |
+
 
 
 | 🧭 Action                   | Key |
